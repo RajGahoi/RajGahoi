@@ -24,7 +24,7 @@
 
 > *“Engineering low-latency distributed systems, cluster memory diagnostic tooling, and mission-critical cloud infrastructure with mechanical sympathy and zero-cost abstractions.”*
 
-<p>I'm a <strong>Systems &amp; Distributed Software Engineer</strong> and active core contributor to the <strong>Linux Foundation (Valkey &amp; Valkey GLIDE)</strong>. I engineer high-throughput in-memory datastores, asynchronous event runtimes, and zero-drift network protocols — prioritizing mathematical invariants and deterministic performance under scale.</p>
+<p>I'm a <strong>Systems &amp; Distributed Software Engineer</strong> with <strong>152+ merged open-source PRs</strong> (targeting <strong>1,024</strong>) and an active contributor to the <strong>Linux Foundation (Valkey &amp; Valkey GLIDE)</strong> — publicly credited <strong>twice</strong> by Valkey maintainers in Valkey Admin 1.2 &amp; 1.3 (100K+ Docker pulls). I also contribute to <strong>NVIDIA (<code>cudaq-pulse</code>)</strong>, <strong>OSGeo (<code>grass</code>)</strong>, and TypeScript/Python developer tooling.</p>
 
 <!-- COORDINATES & TELEMETRY STRIP -->
 <table width="100%" cellpadding="10" cellspacing="4">
