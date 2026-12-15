@@ -2,7 +2,7 @@ import math, os, shutil
 from xml.sax.saxutils import escape as e
 SERIF="Georgia, 'Times New Roman', serif"; SANS="Inter, 'Segoe UI', Helvetica, Arial, sans-serif"
 NAME="RAJ GAHOI"
-STATS=[("35+","Merged PRs"),("35","Public repos"),("265","LeetCode"),("400+","Unit tests"),("5","Languages")]
+STATS=[("152+","Merged PRs"),("35","Public repos"),("265","LeetCode"),("400+","Unit tests"),("5","Languages")]
 WORK=[("Valkey GLIDE","Rust  ·  C++  ·  Linux Foundation",["Core contributor to the official multi-language driver:","WATCH abort handling, replica routing, telemetry."],"https://github.com/valkey-io/valkey-glide/pulls?q=is%3Apr+author%3ARajGahoi"),
  ("valkey-probe","Rust  ·  Go",["Cluster diagnostic CLI for hash-slot skew, key","imbalance and node health across 16,384 slots."],"https://github.com/RajGahoi/valkey-probe"),
  ("Python iCalendar","Python  ·  RFC 5545",["Serialization optimizations and vTimeZone fault","tolerance in the standard Python calendar library."],"https://github.com/PyCalendar/icalendar/pulls?q=is%3Apr+author%3ARajGahoi"),
@@ -168,7 +168,7 @@ def footer(K):
     return svg(K,W,H,b,"Contact")
 
 
-STATS=[("35+","Merged PRs"),("35","Public repos"),("265","LeetCode solved"),("400+","Unit tests"),("5","Languages")]
+STATS=[("152+","Merged PRs"),("35","Public repos"),("265","LeetCode solved"),("400+","Unit tests"),("5","Languages")]
 SMALL=[("valkey-probe","Rust  ·  Go",["Cluster diagnostic CLI for hash-slot","skew, key imbalance and node health","across all 16,384 slots."],"https://github.com/RajGahoi/valkey-probe"),
  ("Python iCalendar","Python  ·  RFC 5545",["Serialization optimizations and","vTimeZone fault tolerance in the","standard Python calendar library."],"https://github.com/PyCalendar/icalendar/pulls?q=is%3Apr+author%3ARajGahoi"),
  ("TrustNest","React  ·  Node",["Verified property marketplace with a","fraud-prevention pipeline and trust","scoring across 140+ listings."],"https://rajgahoi.github.io/trustnest/")]
