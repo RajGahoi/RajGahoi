@@ -36,4 +36,5 @@
 
 <br>
 
-<a href="mailto:gahoiraj01@gmail.com"><img src="assets/footer.svg?v=ivory3" width="100%" alt="Contact"></a>
+<a href="mailto:gahoiraj01@gmail.com"><img src="assets/pacman-ivory.svg?v=ivory3" width="100%" alt="Contribution graph">
+<img src="assets/footer.svg?v=ivory3" width="100%" alt="Contact"></a>
