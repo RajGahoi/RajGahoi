@@ -69,9 +69,9 @@
 <table width="100%" cellpadding="14" cellspacing="4">
 <tr>
 <td bgcolor="#0E0517" align="center" width="20%">
-  <font color="#94A3B8" size="1">LINUX FOUNDATION</font><br/>
-  <strong><font color="#F472B6" size="6">35+</font></strong><br/>
-  <font color="#E2E8F0" size="2"><b>CORE OSS MERGES</b></font>
+  <font color="#94A3B8" size="1">VERIFIED GITHUB</font><br/>
+  <strong><font color="#F472B6" size="6">152+</font></strong><br/>
+  <font color="#E2E8F0" size="2"><b>MERGED OSS PRs</b></font>
 </td>
 <td bgcolor="#0E0517" align="center" width="20%">
   <font color="#94A3B8" size="1">SOURCE PLATFORMS</font><br/>
