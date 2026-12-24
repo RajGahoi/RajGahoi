@@ -1,35 +1,20 @@
-<div align="center">
-  <img src="assets/hero.svg?v=ivory5" width="100%" alt="Raj Gahoi">
-</div>
+### Raj Gahoi
 
-<p align="center">
-  <a href="https://github.com/RajGahoi"><img src="assets/btn-github.svg?v=ivory5" height="44" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/raj-gahoi/"><img src="assets/btn-linkedin.svg?v=ivory5" height="44" alt="LinkedIn"></a>
-  <a href="https://leetcode.com/u/raj_gahoi/"><img src="assets/btn-leetcode.svg?v=ivory5" height="44" alt="LeetCode"></a>
-  <a href="https://rajgahoi.github.io/portfolio/"><img src="assets/btn-portfolio.svg?v=ivory5" height="44" alt="Portfolio"></a>
-  <a href="mailto:gahoiraj01@gmail.com"><img src="assets/btn-email.svg?v=ivory5" height="44" alt="Email"></a>
-</p>
+Software Engineering Intern · Backend Runtimes & Distributed Systems · **164+ Merged OSS PRs**
 
-<img src="assets/stats.svg?v=ivory5" width="100%" alt="Key metrics">
+[Portfolio](https://rajgahoi.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/raj-gahoi/) · [LeetCode (265+)](https://leetcode.com/u/raj_gahoi/) · [Email](mailto:gahoiraj01@gmail.com)
 
-<br>
+---
 
-<img src="assets/h-work.svg?v=ivory5" width="100%" alt="Selected work">
-<table>
-<tr>
-<td width="33%"><a href="https://github.com/RajGahoi/valkey-probe"><img src="assets/card-1.svg?v=ivory5" width="100%" alt="valkey-probe"></a></td>
-<td width="33%"><a href="https://github.com/PyCalendar/icalendar/pulls?q=is%3Apr+author%3ARajGahoi"><img src="assets/card-2.svg?v=ivory5" width="100%" alt="Python iCalendar"></a></td>
-<td width="33%"><a href="https://rajgahoi.github.io/trustnest/"><img src="assets/card-3.svg?v=ivory5" width="100%" alt="TrustNest"></a></td>
-</tr>
-</table>
+**Open Source**
+- **Valkey (Linux Foundation):** 10+ merged PRs across [`valkey-glide`](https://github.com/valkey-io/valkey-glide/pulls?q=is%3Apr+author%3ARajGahoi) & [`valkey-admin`](https://github.com/valkey-io/valkey-admin/pulls?q=is%3Apr+author%3ARajGahoi) (Rust, Go, Python, TypeScript)
+- **Encode (`uvicorn`, `django-rest-framework`):** WebSocket socket-draining fix (`#3235`) & ViewSet `as_view()` concurrency fix (`#10087`)
+- **AI & Durability Infra:** 30+ merged PRs across [`CONTINUUM`](https://github.com/Under-Research-Labs/CONTINUUM/pulls?q=is%3Apr+author%3ARajGahoi), `pydantic-ai`, `chromadb`, `icalendar`, and `snaglet`
 
-<br>
+**Projects**
+- **[TrustNest](https://rajgahoi.github.io/trustnest/)** — Trust-first verified marketplace platform (React, TypeScript, Node.js, SQLite)
+- **[valkey-probe](https://github.com/RajGahoi/valkey-probe)** — Lightweight Valkey telemetry & health-check utility
 
-<img src="assets/h-activity.svg?v=ivory5" width="100%" alt="Contribution graph">
-<div align="center">
-  <img src="assets/pacman-ivory.svg?v=ivory5" width="100%" alt="Contribution graph">
-</div>
+---
 
-<br>
-
-<a href="mailto:gahoiraj01@gmail.com"><img src="assets/footer.svg?v=ivory5" width="100%" alt="Contact"></a>
+![Contribution graph](assets/pacman-ivory.svg?v=ivory5)
