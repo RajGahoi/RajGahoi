@@ -187,17 +187,22 @@ def hero(K):
         x1=600+math.tan(math.radians(a))*760; x2=600+math.tan(math.radians(a+w))*760
         beams+=f'<polygon points="600,-30 {x1:.0f},690 {x2:.0f},690" fill="url(#beam)"/>'
     bat="".join(f'<line x1="{cx+(250 if i%3==0 else 262)*math.cos(a):.1f}" y1="{cy+(250 if i%3==0 else 262)*math.sin(a):.1f}" x2="{cx+292*math.cos(a):.1f}" y2="{cy+292*math.sin(a):.1f}" stroke="{K["gold"]}" stroke-opacity=".55" stroke-width="{6 if i%3==0 else 3.5}"/>' for i in range(12) for a in [math.radians(i*30-90)])
-    tk="".join(f'<line x1="{cx+304*math.cos(a):.1f}" y1="{cy+304*math.sin(a):.1f}" x2="{cx+(322 if k%5==0 else 314)*math.cos(a):.1f}" y2="{cy+(322 if k%5==0 else 314)*math.sin(a):.1f}" stroke="{K["gold"]}" stroke-opacity="{.7 if k%5==0 else .35}"/>' for k in range(120) for a in [math.radians(k*3-90)])
+    tk="".join(f'<line x1="{cx+304*math.cos(a):.1f}" y1="{cy+304*math.sin(a):.1f}" x2="{cx+(322 if k%5==0 else 314)*math.cos(a):.1f}" y2="{cy+(322 if k%5==0 else 314)*math.sin(a):.1f}" stroke="{K["gold"]}" stroke-opacity="{.7 if k%5==0 else .35}"/>' for k in range(60) for a in [math.radians(k*6-90)])
     rot=lambda d,t,inner:f'<g><animateTransform attributeName="transform" type="rotate" from="0 {cx} {cy}" to="{d} {cx} {cy}" dur="{t}s" repeatCount="indefinite"/>{inner}</g>'
-    hand=lambda ang,ln,wd:f'<path d="M{cx-wd} {cy+20}L{cx-wd*.6:.1f} {cy-ln*.35:.1f}L{cx} {cy-ln}L{cx+wd*.6:.1f} {cy-ln*.35:.1f}L{cx+wd} {cy+20}Z" transform="rotate({ang} {cx} {cy})" fill="url(#gd)" opacity=".4"/>'
+    from datetime import datetime, timedelta, timezone
+    now_ist=datetime.now(timezone(timedelta(hours=5,minutes=30)))
+    sec_ang=now_ist.second*6
+    min_ang=(now_ist.minute+now_ist.second/60)*6
+    hr_ang=((now_ist.hour%12)+now_ist.minute/60+now_ist.second/3600)*30
+    anim_hand=lambda ang,dur,ln,wd:f'<g><animateTransform attributeName="transform" type="rotate" from="{ang:.2f} {cx} {cy}" to="{ang+360:.2f} {cx} {cy}" dur="{dur}s" repeatCount="indefinite"/><path d="M{cx-wd} {cy+20}L{cx-wd*.6:.1f} {cy-ln*.35:.1f}L{cx} {cy-ln}L{cx+wd*.6:.1f} {cy-ln*.35:.1f}L{cx+wd} {cy+20}Z" fill="url(#gd)" opacity=".55"/></g>'
     corners="".join(f'<path d="M{x} {y+dy*28}L{x} {y}L{x+dx*28} {y}" fill="none" stroke="url(#fo)" stroke-width="2"/>' for x,y,dx,dy in [(12,12,1,1),(W-12,12,-1,1),(12,H-12,1,-1),(W-12,H-12,-1,-1)])
     nm='x="609" y="388" text-anchor="middle" font-family="%s" font-size="122" font-weight="700" letter-spacing="18"'%SERIF
     ex=f'<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{K["g"][0]}" stop-opacity=".22"/><stop offset="1" stop-color="{K["g"][0]}" stop-opacity="0"/></linearGradient><filter id="bm" x="-20%" y="-10%" width="140%" height="120%"><feGaussianBlur stdDeviation="9"/></filter><filter id="hl" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="14"/></filter><linearGradient id="sw" gradientUnits="userSpaceOnUse" x1="-500" y1="0" x2="-100" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/><animate attributeName="x1" values="-500;1300;1300" keyTimes="0;.5;1" dur="8s" repeatCount="indefinite"/><animate attributeName="x2" values="-100;1700;1700" keyTimes="0;.5;1" dur="8s" repeatCount="indefinite"/></linearGradient>'
     css=".sp{transform-box:fill-box;transform-origin:center;animation:sp 3.6s ease-in-out infinite}@keyframes sp{0%,100%{opacity:0;transform:scale(.2) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}}.dr{animation:dr 2.4s ease-out .4s both}@keyframes dr{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}.bm{animation:bm 7s ease-in-out infinite alternate}@keyframes bm{from{opacity:.55}to{opacity:1}}"
     body=f'''<g clip-path="url(#cp)"><ellipse cx="{cx}" cy="{cy}" rx="560" ry="360" fill="url(#gl)"/><g class="bm" filter="url(#bm)">{beams}</g>
 {rot(360,500,rosette(cx,cy,250,130,96,K["gold"],.16))}{rot(-360,360,rosette(cx,cy,168,86,72,K["g"][0],.18))}
-<circle cx="{cx}" cy="{cy}" r="330" fill="none" stroke="{K['gold']}" stroke-opacity=".4"/>{tk}{bat}{hand(305,170,9)}{hand(60,250,6)}
-<g><animateTransform attributeName="transform" type="rotate" from="0 {cx} {cy}" to="360 {cx} {cy}" dur="60s" repeatCount="indefinite"/><line x1="{cx}" y1="{cy+60}" x2="{cx}" y2="{cy-300}" stroke="{K['gold']}" stroke-opacity=".7" stroke-width="1.5"/><circle cx="{cx}" cy="{cy-250}" r="4.5" fill="{K['gold']}"/></g>
+<circle cx="{cx}" cy="{cy}" r="330" fill="none" stroke="{K['gold']}" stroke-opacity=".4"/>{tk}{bat}{anim_hand(hr_ang,43200,170,9)}{anim_hand(min_ang,3600,250,6)}
+<g><animateTransform attributeName="transform" type="rotate" from="{sec_ang:.2f} {cx} {cy}" to="{sec_ang+360:.2f} {cx} {cy}" dur="60s" repeatCount="indefinite"/><line x1="{cx}" y1="{cy+60}" x2="{cx}" y2="{cy-300}" stroke="{K['gold']}" stroke-opacity=".7" stroke-width="1.5"/><circle cx="{cx}" cy="{cy-250}" r="4.5" fill="{K['gold']}"/></g>
 {dust}</g>
 <rect x="22" y="22" width="{W-44}" height="{H-44}" rx="8" fill="none" stroke="{K['hr']}"/>{corners}
 <circle cx="56" cy="68" r="4" fill="{K['green']}"><animate attributeName="opacity" values="1;.35;1" dur="2.6s" repeatCount="indefinite"/></circle>{caps(K,70,72,"Open to roles",10.5,K["tx"],ls=3)}{caps(K,1130,72,"Greater Noida, India",10.5,anchor="end",ls=3)}
